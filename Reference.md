@@ -4,3 +4,4 @@
   
 ## 물리 관련  
 [돌림힘의 작용에 관한 내용](https://post.naver.com/viewer/postView.nhn?volumeNo=29120450&memberNo=28329369)  
+[알짜 돌림힘](https://blog.naver.com/at3650/220225345673)  
